@@ -1,0 +1,110 @@
+1621594213567	geckodriver	INFO	Listening on 127.0.0.1:62617
+1621594216629	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileIQenxn"
+1621594217017	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new Error("", "(unknown module)"))
+1621594219190	Marionette	INFO	Listening on port 62625
+1621594219325	Marionette	WARN	TLS certificate errors will be ignored for this session
+1621594220144	Marionette	INFO	Stopped listening on port 62625
+console.error: Region.jsm: "Error fetching region" (new TypeError("NetworkError when attempting to fetch resource.", ""))
+console.error: Region.jsm: "Failed to fetch region" (new Error("NO_RESULT", "resource://gre/modules/Region.jsm", 419))
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1621594220742	geckodriver	INFO	Listening on 127.0.0.1:62657
+1621594223785	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofilecARs8v"
+1621594224161	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new Error("", "(unknown module)"))
+1621594226202	Marionette	INFO	Listening on port 62665
+1621594226472	Marionette	WARN	TLS certificate errors will be ignored for this session
+1621594227445	Marionette	INFO	Stopped listening on port 62665
+console.error: services.settings: 
+  main/message-groups Signature failed  TypeError: NetworkError when attempting to fetch resource.
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1621594227989	geckodriver	INFO	Listening on 127.0.0.1:62695
+1621594231050	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileb89YXR"
+1621594231423	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new Error("", "(unknown module)"))
+1621594233466	Marionette	INFO	Listening on port 62703
+1621594233733	Marionette	WARN	TLS certificate errors will be ignored for this session
+1621594234692	Marionette	INFO	Stopped listening on port 62703
+console.warn: services.settings: main/partitioning-exempt-urls sync interrupted by shutdown
+console.error: services.settings: 
+  main/message-groups Signature failed  TypeError: NetworkError when attempting to fetch resource.
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1623744958992	geckodriver	INFO	Listening on 127.0.0.1:28073
+1623744962030	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile2kr6JX"
+1623744962478	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile2kr6JX\\search.json.mozlz4", (void 0)))
+1623744964644	Marionette	INFO	Listening on port 28082
+1623744964676	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623744972638	Marionette	INFO	Stopped listening on port 28082
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+1623745275104	geckodriver	INFO	Listening on 127.0.0.1:28308
+1623745278145	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile5NfcRV"
+1623745278606	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile5NfcRV\\search.json.mozlz4", (void 0)))
+1623745280951	Marionette	INFO	Listening on port 28317
+1623745281285	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623745523607	Marionette	INFO	Stopped listening on port 28317
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+"--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileD4Alls"
+1623745453787	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileD4Alls\\search.json.mozlz4", (void 0)))
+1623745456990	Marionette	INFO	Listening on port 28470
+1623745457413	Marionette	WARN	TLS certificate errors will be ignored for this session
+Marionette threw an error: TypeError: browsingContextFn().currentWindowGlobal is null
+getMarionetteCommandsActorProxy/get/<@chrome://marionette/content/actors/MarionetteCommandsParent.jsm:327:29
+
+1623745478696	Marionette	INFO	Stopped listening on port 28470
+1623745522087	geckodriver	INFO	Listening on 127.0.0.1:28564
+1623745525118	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileBNZthq"
+1623745525596	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileBNZthq\\search.json.mozlz4", (void 0)))
+1623745527618	Marionette	INFO	Listening on port 28573
+1623745527751	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623746324364	geckodriver	INFO	Listening on 127.0.0.1:29216
+1623746327416	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileOvicfr"
+1623746327863	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileOvicfr\\search.json.mozlz4", (void 0)))
+1623746330324	Marionette	INFO	Listening on port 29224
+1623746330551	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623746653698	Marionette	INFO	Stopped listening on port 29224
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+"--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile3MyH8i"
+1623746549372	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofile3MyH8i\\search.json.mozlz4", (void 0)))
+1623746551461	Marionette	INFO	Listening on port 29301
+1623746551653	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623746651686	geckodriver	INFO	Listening on 127.0.0.1:29368
+1623746654732	mozrunner::runner	INFO	Running command: "C:\\Program Files\\Mozilla Firefox\\firefox.exe" "--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofilecWwBG6"
+1623746655180	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofilecWwBG6\\search.json.mozlz4", (void 0)))
+1623746657626	Marionette	INFO	Listening on port 29376
+1623746657869	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623746745706	Marionette	INFO	Stopped listening on port 29376
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
+"--marionette" "-foreground" "-no-remote" "-profile" "C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileVwQn4f"
+1623746735681	Marionette	INFO	Marionette enabled
+console.warn: SearchSettings: "get: No settings file exists, new profile?" (new NotFoundError("Could not open the file at C:\\Users\\6mond\\AppData\\Local\\Temp\\rust_mozprofileVwQn4f\\search.json.mozlz4", (void 0)))
+1623746738042	Marionette	INFO	Listening on port 29445
+1623746738470	Marionette	WARN	TLS certificate errors will be ignored for this session
+1623746739849	Marionette	INFO	Stopped listening on port 29445
+console.error: services.settings: 
+  main/message-groups Signature failed  TypeError: NetworkError when attempting to fetch resource.
+console.error: services.settings: 
+  main/partitioning-exempt-urls Signature failed  TypeError: NetworkError when attempting to fetch resource.
+
+###!!! [Child][RunMessage] Error: Channel closing: too late to send/recv, messages will be lost
+
