@@ -1,3 +1,5 @@
+import time
+
 from POM.action.idoc.idoc_regis_action import IdocRegisAction
 
 class IdocRegisBusiness():
@@ -28,6 +30,7 @@ class IdocRegisBusiness():
 
         # 点击注册
         cls.ra.get_limit_regis_button().click()
+        time.sleep(1)
 
 
 

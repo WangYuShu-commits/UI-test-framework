@@ -1,3 +1,5 @@
+import time
+
 from POM.common.uiOperator import UiOprator
 
 # 封装登录页面所有的元素对象
