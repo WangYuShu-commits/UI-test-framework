@@ -28,5 +28,5 @@ class IdocRegisCase():
 
 if __name__ == '__main__':
     # 列表版本（数据类型版本）的数据驱动 =》 把测试数据放在py文件里面  放在外面的实现方法 =》放在excel里面
-    IdocRegisCase.idoc_regis_case('regis_case_001', 'Chrome', '123123', '123123', '123123', '项目经理', 'css selector', '.error-message', '请输入格式正确邮箱。')
-    IdocRegisCase.idoc_regis_case('regis_case_002', 'Chrome', 'ts', '123123', '123123', '项目经理', 'css selector', '.title', '快速入门')
+    # IdocRegisCase.idoc_regis_case('regis_case_001', 'Chrome', '123123', '123123', '123123', '项目经理', 'css selector', '.error-message', '请输入格式正确邮箱。')
+    IdocRegisCase.idoc_regis_case('regis_case_002', 'Chrome', 'ts123333@qq.com', '123123', '123123', '项目经理', 'id', 'login', '登录')
