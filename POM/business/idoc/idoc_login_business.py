@@ -4,7 +4,7 @@ class IdocLoginBusiness():
     la = IdocLoginAction  # 不是实例化，为了方便使用
 
     @classmethod
-    def boss_login_business(cls, user, pwd):
+    def idoc_login_business(cls, user, pwd):
         # 用户名输入框操作
         cls.la.get_username().clear()
         cls.la.get_username().send_keys(user)

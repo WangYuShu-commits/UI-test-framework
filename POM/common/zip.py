@@ -3,7 +3,7 @@ import time
 
 sys.path.append(r'D:\pythoncode')  # 把Python代码的工程的路径添加到 系统环境变量里面
 PYTHONPATH = r'D:\pythoncode\GUI自动化'  # 把自定义包的路径声明进来
-from GUI.POM.common.PATH import *
+from POM.common.PATH import *
 import os
 import zipfile
 """

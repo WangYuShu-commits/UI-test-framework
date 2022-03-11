@@ -22,3 +22,28 @@ class IdocGuideAction():
     @classmethod
     def get_start_button(cls):
         return cls.uo.get_element('class', '.dsm-c-button')
+
+    # 定位继续按钮
+    @classmethod
+    def get_go_on_button(cls):
+        return cls.uo.get_element('xpath', '//button[@class="dsm-c-button"]')
+
+    # 定位返回上一步按钮
+    @classmethod
+    def get_back_button(cls):
+        return cls.uo.get_element('xpath', '//div[@class="last-step-btn"]')
+
+    # 定位跳过按钮
+    @classmethod
+    def get_skip_button(cls):
+        return cls.uo.get_element('xpath', '//button[@class="c-guide-jump-button"]')
+
+    # 定位图钉评论输入区域
+    @classmethod
+    def get_comment_area(cls):
+        return cls.uo.get_element('class', '.dsm-c-textarea2')
+
+    # 弹窗里的跳过
+    @classmethod
+    def get_skip_inner_button(cls):
+        return cls.uo.get_element('class', '.dsm-c-buttons')
