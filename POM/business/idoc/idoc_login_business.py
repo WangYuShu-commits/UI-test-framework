@@ -1,3 +1,5 @@
+import time
+
 from POM.action.idoc.idoc_login_action import IdocLoginAction
 
 class IdocLoginBusiness():
@@ -15,3 +17,4 @@ class IdocLoginBusiness():
 
         # 登录按钮输入框操作
         cls.la.get_login_button().click()
+        time.sleep(5)

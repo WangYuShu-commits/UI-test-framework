@@ -5,13 +5,13 @@ class IdocLoginCase():
     uo = UiOprator
 
     @classmethod
-    def idoc_login_case(cls,caseid,browser,user,pwd,how,what,expt):
+    def idoc_login_case(cls, caseid, browser, user, pwd, how, what, expt):
         # 在每条GUI测试用例调用之前都必须得到driver对象，所以必须首先调用get_driver方法
         cls.uo.get_driver(browser)
         # 调用业务逻辑层的登录业务
-        cls.ilb.idoc_login_business(user,pwd)
+        cls.ilb.idoc_login_business(user, pwd)
         # 断言
-        rest,msg,img = cls.uo.assert_equal(caseid,how,what,expt)
+        rest,msg,img = cls.uo.assert_equal(caseid, how, what, expt)
         # 数据清理；关闭浏览器
         cls.uo.close_browser()
         return rest, msg, img

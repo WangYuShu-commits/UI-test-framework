@@ -34,7 +34,38 @@ class UiOprator():
         cls.driver.maximize_window()
         cls.driver.implicitly_wait(wait_time)
         cls.driver.get(cls.url)
+    @classmethod
+    def switch_handle(cls):
+        '''
+        切换页柄
+        :return: none
+        '''
+        handle = cls.driver.current_window_handle  # 获取当前光标所处的句柄
+        li = cls.driver.window_handles   # 获取driver对象打开的窗口的所有句柄，以列表返回
+        cls.driver.switch_to.window(li[-1])  # 切换到当driver对象打开窗口的最新的句柄
 
+    @classmethod
+    def get_iframe(cls, iframe_path):
+        '''
+        为了切换进入iframe框架内方便定位元素
+        :param iframe_path: iframe在html中的位置
+        :return: none
+        '''
+
+        iframe = cls.driver.find_element('xpath', f'{iframe_path}')
+        cls.driver.switch_to.frame(iframe)
+
+    # @classmethod
+    # def mouse_thing(cls, x, y, botton):  # 鼠标单击操作
+    #     '''
+    #     该函数用作进行全局鼠标操作
+    #     :param x: x轴的值
+    #     :param y: y轴的值
+    #     :param botton: 1：左键  2：右键  3：鼠标中键
+    #     :return: 无
+    #     '''
+    #     mouse = PyMouseMeta()
+    #     mouse.click(x, y, button=botton)
 
     @classmethod
     def get_element(cls,how,what,wait_time=1,per_time=1):
@@ -62,6 +93,15 @@ class UiOprator():
                 timer += per_time
                 time.sleep(1)
                 continue
+    @classmethod
+    def javascript_send(cls, whitch, ele, word):
+        '''
+        针对无法使用sendkeys输入的文本框，使用js输入
+        :param word: 需要输入的文本
+        :param ele: 需要输入的输入框元素
+        :return: none
+        '''
+        cls.driver.execute_script(f'document.getElementsBy{whitch}("{ele}")[0].value="{word}"')
     @classmethod
     def get_element_by_opcv(cls,how,what):
         """
