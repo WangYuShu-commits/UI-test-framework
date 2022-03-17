@@ -1,0 +1,54 @@
+from POM.common.uiOperator import UiOprator
+# 封装登录页面所有的元素对象
+class IdocNewAppAction():
+    uo = UiOprator
+
+    # 进入页面后的更新弹窗关闭按钮
+    @classmethod
+    def get_x(cls):  # 需要driver对象做后续操作，driver对象从common中的uiOperate模块中的get_driver
+        return cls.uo.get_element('xpath', '//i[@class="dsm-c-icon idoc_iconfont icon-_demo_close"]')
+
+    # 定位新建项目按钮
+    @classmethod
+    def get_create_button(cls):
+        return cls.uo.get_element('id', 'create-app')
+
+    # 定位项目属性下拉框
+    @classmethod
+    def get_property_select(cls):
+        return cls.uo.get_element('css selector', '.select-title')
+
+    # 定位私有选项
+    @classmethod
+    def get_personal_choice(cls):
+        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[1]/div/div[2]/div/div/ul/li[1]/span/span')
+
+    # 定位团队选项
+    @classmethod
+    def get_team_choice(cls):
+        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[1]/div/div[2]/div/div/ul/li[2]/span/span')
+
+    # 定位项目名称输入框
+    @classmethod
+    def get_name_insert(cls):
+        return cls.uo.get_element('tag name', 'input')
+
+    # 定位原型稿选项
+    @classmethod
+    def get_prototype(cls):
+        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[1]/div/div[3]/div[1]/div[2]/div[1]')
+
+    # 定位设计稿选项
+    @classmethod
+    def get_design(cls):
+        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[1]/div/div[3]/div[1]/div[2]/div[2]')
+
+    # 定位确定按钮
+    @classmethod
+    def get_sure(cls):
+        return cls.uo.get_element('css selector', '.dsm-c-buttons.dsm-c-spc-button')
+
+    # 定位取消按钮
+    @classmethod
+    def get_cancel(cls):
+        return cls.uo.get_element('css selector', '.dsm-c-buttons')
