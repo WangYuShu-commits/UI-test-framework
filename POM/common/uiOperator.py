@@ -6,6 +6,7 @@ import cv2 as cv
 import os
 from PIL import ImageGrab
 from selenium.common.exceptions import ElementNotVisibleException
+from selenium.webdriver.common.action_chains import ActionChains
 
 
 
@@ -43,7 +44,14 @@ class UiOprator():
         handle = cls.driver.current_window_handle  # 获取当前光标所处的句柄
         li = cls.driver.window_handles   # 获取driver对象打开的窗口的所有句柄，以列表返回
         cls.driver.switch_to.window(li[-1])  # 切换到当driver对象打开窗口的最新的句柄
-
+    @classmethod
+    def hover_ele(cls, how1, what1):
+        '''
+        该方法需传入一个坐标，鼠标hover该坐标
+        :return: none
+        '''
+        tiget = cls.driver.find_element(how1, what1)
+        ActionChains(cls.driver).move_to_element(tiget).perform()
     @classmethod
     def get_iframe(cls, iframe_path):
         '''
@@ -54,7 +62,15 @@ class UiOprator():
 
         iframe = cls.driver.find_element('xpath', f'{iframe_path}')
         cls.driver.switch_to.frame(iframe)
-
+    @classmethod
+    def scroll_last(cls, x, y):
+        '''
+        该方法可以让滚动条滚动到指定的位置，用于定位超出列表长度的元素
+        x:x轴的值
+        y：y轴需要滚动的值
+        :return: none
+        '''
+        cls.driver.execute_script(f"window.scrollBy({x}.{y})")
     # @classmethod
     # def mouse_thing(cls, x, y, botton):  # 鼠标单击操作
     #     '''
@@ -66,7 +82,16 @@ class UiOprator():
     #     '''
     #     mouse = PyMouseMeta()
     #     mouse.click(x, y, button=botton)
-
+    @classmethod
+    def mouse_right_click(cls, how2, what2):
+        '''
+        用于鼠标右击元素
+        :param how2: 定位元素的方式
+        :param what2: 定位元素的表达式
+        :return: none
+        '''
+        tiget1 = cls.driver.find_element(how2, what2)
+        ActionChains(cls.driver).context_click(tiget1).perform()
     @classmethod
     def get_element(cls,how,what,wait_time=1,per_time=1):
         '''
@@ -145,10 +170,10 @@ class UiOprator():
     # 断言
     # 元素文本内容恒等
     @classmethod
-    def assert_equal(cls,caseid,how,what,expt):
+    def assert_equal(cls, caseid, how, what, expt):
         # 实际结果
         try:
-            rest = cls.get_element(how,what).text  #获取文本内容
+            rest = cls.get_element(how, what).text  #获取文本内容
         except Exception as e:
             print(f'【{caseid}】测试失败，请检查您的用例，或者代码')
             img_name = time.strftime("%Y%m%d%X").replace(':', '') + '.png'  # 生成唯一的img_name

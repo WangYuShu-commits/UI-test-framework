@@ -52,3 +52,33 @@ class IdocNewAppAction():
     @classmethod
     def get_cancel(cls):
         return cls.uo.get_element('css selector', '.dsm-c-buttons')
+
+    # 定位项目内返回按钮
+    @classmethod
+    def get_back(cls):
+        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[2]/div[1]/div[1]')
+
+    # 定位项目删除按钮
+    @classmethod
+    def get_del_app_button(cls):
+        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[2]/div/div[1]/div/div[2]/div[3]/ul/li[7]/span')
+
+    # 项目删除确定按钮
+    @classmethod
+    def get_del_sure_button(cls):
+        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/button[1]')
+
+    # 点击回收站按钮
+    @classmethod
+    def get_truncate(cls):
+        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[1]/div[2]/div/div[1]/div[1]/ul/li[5]')
+
+    # 定位到整个回收站表单
+    @classmethod
+    def get_table(cls):
+        return cls.uo.get_element('css selector', '.c-table-tbody')
+
+    # 定位到回收列表最后一个项目
+    @classmethod
+    def get_last_app(cls):
+        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[2]/div/div[1]/div/div[2]/div[2]/div/div/div[1]/div[2]/div[1]/table/tbody/tr[last()]/td[2]/div/div/span')

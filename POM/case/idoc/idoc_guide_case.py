@@ -2,7 +2,7 @@ import time
 
 from POM.business.idoc.idoc_guide_business import IdocGuideBusiness
 from POM.common.uiOperator import UiOprator
-class IdocLoginCase():
+class IdocGuideCase():
     igb = IdocGuideBusiness
     uo = UiOprator
 
@@ -22,6 +22,6 @@ class IdocLoginCase():
 
 if __name__ == '__main__':
     # 列表版本（数据类型版本）的数据驱动 =》 把测试数据放在py文件里面  放在外面的实现方法 =》放在excel里面
-    IdocLoginCase.idoc_guide_case('guide_case_001', 'Chrome', '正向流程', 'css selector', '.name', '全部')
-    IdocLoginCase.idoc_guide_case('guide_case_001', 'Chrome', '输入图钉后跳过', 'css selector', '.name', '全部')
-    IdocLoginCase.idoc_guide_case('guide_case_001', 'Chrome', '返回上一步', 'css selector', '.title', '添加设计')
+    IdocGuideCase.idoc_guide_case('guide_case_001', 'Chrome', '正向流程', 'css selector', '.name', '全部')
+    IdocGuideCase.idoc_guide_case('guide_case_001', 'Chrome', '输入图钉后跳过', 'css selector', '.name', '全部')
+    IdocGuideCase.idoc_guide_case('guide_case_001', 'Chrome', '返回上一步', 'css selector', '.title', '添加设计')
