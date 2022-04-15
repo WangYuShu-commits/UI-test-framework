@@ -8,7 +8,7 @@ class IdocRegisCase():
 
     @classmethod
     def idoc_regis_case(cls, caseid, browser, eml, pwd, copwd, jobchoice, how, what, expt):
-        if expt == '快速入门':
+        if expt == '登录':
             eml1 = eml + str(int(time.time())) + "@qq.com"
             cls.uo.get_driver(browser)
             cls.irb.idoc_regis_business(eml1, pwd, copwd, jobchoice)

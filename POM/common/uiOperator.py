@@ -338,7 +338,6 @@ class UiOprator():
     @classmethod
     def assert_opcv(cls, caseid, png_name, target_name,expt):
         '''
-
         :param caseid: 用例编号
         :param png_name: 模板（截图）图片名字
         :param target_name: 匹配的图片名字

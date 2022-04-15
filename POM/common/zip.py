@@ -31,6 +31,7 @@ def zipDir(dirpath,outFullName):
     """
 
     for path,dirnames,filenames in os.walk(dirpath):
+        # os.walk输入一个路径名称，以yield的方式(其实是一个生成器)返回一个三元组 dirpath, dirnames, filenames
         # 去掉目标跟路径，只对目标文件夹下边的文件及文件夹进行压缩
         fpath = path.replace(dirpath,'')
         for filename in filenames:

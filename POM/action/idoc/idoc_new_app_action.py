@@ -82,3 +82,16 @@ class IdocNewAppAction():
     @classmethod
     def get_last_app(cls):
         return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[2]/div/div[1]/div/div[2]/div[2]/div/div/div[1]/div[2]/div[1]/table/tbody/tr[last()]/td[2]/div/div/span')
+
+    # RP拆分提示组件
+    @classmethod
+    def get_first_next(cls):
+        return cls.uo.get_element('xpath', '//*[@id="article-content"]/div[1]/div[3]/div[2]/div/div[1]/div/div[2]/button')
+
+    @classmethod
+    def get_second_next(cls):
+        return cls.uo.get_element("xpath", '//*[@id="article-content"]/div[1]/div[3]/div[2]/div/div[1]/div/div[2]/button[2]')
+
+    @classmethod
+    def get_thred_next(cls):
+        return cls.uo.get_element('xpath', '//*[@id="article-content"]/div[1]/div[3]/div[2]/div/div[1]/div/div[2]/button[2]')

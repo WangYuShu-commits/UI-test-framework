@@ -86,6 +86,12 @@ class IdocNewAppBusiness():
             cls.inaa.get_prototype().click()
             cls.inaa.get_sure().click()
             time.sleep(3)
+            cls.inaa.get_first_next().click()
+            time.sleep(1)
+            cls.inaa.get_second_next().click()
+            time.sleep(1)
+            cls.inaa.get_thred_next().click()
+            time.sleep(1)
             cls.inaa.get_back().click()
             # 鼠标最近查看的项目
             time.sleep(2)

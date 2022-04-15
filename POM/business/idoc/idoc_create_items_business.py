@@ -16,6 +16,7 @@ class IdocCreateItemsBusiness():
         # 创建项目集
         if flag == '新建':
             cls.icia.get_new_items().click()
+            time.sleep(2)
             cls.icia.get_items_name().send_keys('测试项目集-确认新建')
             cls.icia.get_sure_button().click()
             time.sleep(2)

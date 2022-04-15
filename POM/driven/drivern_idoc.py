@@ -29,7 +29,7 @@ delattr(obj,name):删除对象obj里面的name属性、方法、函数
 class Driven():
 
     def __init__(self):
-        file = os.path.join(DATA_PATH, 'idoc.xlsx')
+        file = os.path.join(DATA_PATH, 'idoc2 .xlsx')
 
         self.do_excel = DoExcel(file)
 

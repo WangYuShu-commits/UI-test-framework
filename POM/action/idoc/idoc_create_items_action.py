@@ -12,12 +12,12 @@ class IdocCreateItemsAction():
     # 封装创建项目集按钮
     @classmethod
     def get_new_items(cls):
-        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[2]/div/div[1]/div/div[1]/div[1]/div[2]/span')
+        return cls.uo.get_element('xpath', '//*[@id="app"]/div/div/div[1]/div/div[2]/div/div[1]/div/div[1]/div[1]/div[3]/span')
 
     # 封装项目集名字输入框
     @classmethod
     def get_items_name(cls):
-        return cls.uo.get_element('xpath', '/html/body/div[2]/div/div[2]/div/div[2]/div/div/input')
+        return cls.uo.get_element('xpath', '//input[@placeholder="请输入项目集名称"]')
 
     # 封装确定按钮
     @classmethod
